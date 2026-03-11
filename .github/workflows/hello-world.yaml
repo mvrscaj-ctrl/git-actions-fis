@@ -7,4 +7,5 @@ jobs:
   say-hello-inline-bash:
     runs-on: ubuntu-24.04
     steps:
-      - run: echo "Hello from an inline bash script in a GitHub Action Workflow!"
+      - run: echo "Hello from an inline bash script in a GitHub Action Workflow! - testing with a longer message to see how it handles line breaks and formatting in the output of the GitHub Actions logs. This should be displayed properly in the logs without any issues, and it should be clear and easy to read for anyone who is looking at the workflow run details in the GitHub Actions interface.
+      
